@@ -8,7 +8,7 @@ e controla mouse, teclado e monitores.
 
 ### **[Clique aqui para baixar o AceleraPC.exe](https://github.com/WillianPaulino/AceleraPC/releases/latest/download/AceleraPC.exe)**
 
-O download começa na hora e é sempre a versão mais nova. É **um arquivo só** (cerca de 71 MB):
+O download começa na hora e é sempre a versão mais nova. É **um arquivo só** (cerca de 72 MB):
 não tem instalador e não precisa instalar mais nada (nem .NET).
 
 Se você abrir a página de [Releases](https://github.com/WillianPaulino/AceleraPC/releases/latest),
@@ -74,7 +74,7 @@ use **verificar atualizações**, no canto de baixo do menu.
 | Laboratório | **Prova se melhorou**: mede antes e depois, no jogo (FPS, 1% low, tempo de quadro) e no PC parado (CPU, RAM, ping, boot), e dá um veredito honesto, inclusive "não fez diferença" |
 | Jogos | Perfil por jogo instalado e **Jogar com Turbo** (prepara o PC e desfaz ao sair) |
 | Drivers | Drivers da placa de vídeo, rede e áudio; atualizações pelo Windows Update |
-| Periféricos | Mouse, teclado e monitores; testes de polling e de teclas |
+| Periféricos | Mouse, teclado e monitores. Reconhece aparelhos de **70 marcas** e abre o programa oficial de cada um. Controle direto do mouse Rapoo VT9 Air e dos teclados magnéticos AULA HE: acionamento **tecla a tecla**, Rapid Trigger, **Snap Tap** e **perfil VALORANT**. Testes de polling e de teclas |
 
 Cada ajuste mostra se tem **ganho real**, se **depende do PC**, se é **conforto** ou se é **placebo**, com o link da fonte.
 Os placebos ficam separados e nunca entram no Turbo.
@@ -86,6 +86,8 @@ Os placebos ficam separados e nunca entram no Turbo.
 ![Otimizar](prints/03-otimizar.png)
 ![FPS](prints/04-fps.png)
 ![Jogos](prints/05-jogos.png)
+![Teclado magnético tecla a tecla](prints/12-perifericos-teclado.png)
+![Aparelhos e programas oficiais](prints/13-perifericos-aparelhos.png)
 ![Periféricos](prints/06-perifericos-mouse.png)
 ![Drivers](prints/07-drivers.png)
 ![Retrato do PC](prints/11-provas-pc.png)
@@ -95,8 +97,13 @@ Os placebos ficam separados e nunca entram no Turbo.
 - **Funciona em qual Windows?** Windows 10 ou 11, 64 bits.
 - **Como desinstalar?** Feche o app e apague a pasta onde está o `AceleraPC.exe`. Os logs e o
   histórico ficam em `%LOCALAPPDATA%\AceleraPC` e também podem ser apagados.
-- **O controle de DPI, polling e LOD do mouse funciona com qualquer mouse?** Por enquanto só com o
-  **Rapoo VT9Air**. Os outros usam as configurações do Windows e o app do fabricante.
+- **Meu mouse/teclado é de outra marca. Funciona?** O app reconhece aparelhos de 70 marcas (Logitech, Razer,
+  Redragon, Attack Shark, ThundeRobot, VXE, VGN, HyperX, Corsair, Fantech, Machenike e muitas outras) e abre o programa
+  oficial instalado, o configurador web ou a página de download certa. As configurações do Windows e os testes valem
+  para qualquer aparelho. O controle **direto** (mudar DPI, acionamento etc. de dentro do AceleraPC) por enquanto é só
+  do mouse **Rapoo VT9 Air** e dos teclados **AULA HE** (WIN68 HE, WIN60 HE, KP-TE153).
+- **Snap Tap é permitido?** No CS2, não (os servidores oficiais expulsam). No VALORANT não há regra oficial da Riot até
+  hoje, e campeonatos podem proibir. No AULA, **Fn + Shift** liga e desliga direto no teclado.
 - **O Laboratório mexe no jogo?** Não. Ele usa o [PresentMon](https://github.com/GameTechDev/PresentMon) da Intel
   (licença MIT), que lê os quadros de fora, pelos eventos do Windows, sem injetar nada no jogo.
 - **Idioma:** a interface é em português.
