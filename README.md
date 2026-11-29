@@ -52,6 +52,16 @@ use **verificar atualizações**, no canto de baixo do menu.
 
 ![Painel](prints/01-painel.png)
 
+## Visual: vidro líquido em 4 paletas
+
+Fundo vivo com luzes que se movem devagar, menu e cartões de vidro e animações em todo o app. Troque a paleta
+(**Gelo**, **Telemetria**, **Grafeno** ou **Corrida**) pelo botão de aparência na barra de título, ao lado do minimizar:
+vale na hora e fica salvo. Quem prefere menos movimento liga "Movimento reduzido" no mesmo lugar.
+
+![Paleta Grafeno](prints/14-paleta-grafeno.png)
+![Paleta Telemetria](prints/15-paleta-telemetria.png)
+![Paleta Corrida](prints/16-paleta-corrida.png)
+
 ## Seguro por padrão
 
 - Cada aba **analisa primeiro** e só mostra o que pretende fazer.
@@ -59,7 +69,7 @@ use **verificar atualizações**, no canto de baixo do menu.
 - Tudo fica num log, e as otimizações podem ser **desfeitas** na aba Histórico.
 - Pastas do sistema e arquivos pessoais (Documentos, Área de Trabalho, OneDrive) nunca são apagados.
 - O app abre sem administrador. Quando uma ação precisar, o próprio Windows pede permissão (uma vez só).
-- Parado, o app quase não pesa (cerca de 5% de um núcleo no Painel) e pausa tudo quando está minimizado ou com um jogo em tela cheia.
+- Parado, o app quase não pesa e pausa as animações e as medições quando está minimizado, sem foco ou com um jogo em tela cheia.
 
 ## O que tem
 
