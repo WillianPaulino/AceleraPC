@@ -40,9 +40,9 @@ Isso só aparece na primeira vez.
 **4. (Opcional) Atalho na Área de Trabalho:** clique com o botão direito no `AceleraPC.exe` →
 **Mostrar mais opções** → **Enviar para** → **Área de trabalho (criar atalho)**.
 
-**Primeira vez usando?** Vá no **Painel** e clique em **TURBO**. Ele analisa tudo e mostra uma lista
-só com o que é seguro. Você confere, pode clicar em **Simular** para ver o efeito sem mudar nada,
-e só então confirma.
+**Primeira vez usando?** Siga o **Comece por aqui** no Painel: tire um retrato do PC, veja o diagnóstico,
+rode o **TURBO** (ele mostra a lista antes, dá para **Simular** e só então confirmar) e tire outro retrato
+para comparar. Assim você vê o que melhorou de verdade.
 
 ## Atualizações: não precisa baixar de novo
 
@@ -59,6 +59,7 @@ use **verificar atualizações**, no canto de baixo do menu.
 - Tudo fica num log, e as otimizações podem ser **desfeitas** na aba Histórico.
 - Pastas do sistema e arquivos pessoais (Documentos, Área de Trabalho, OneDrive) nunca são apagados.
 - O app abre sem administrador. Quando uma ação precisar, o próprio Windows pede permissão (uma vez só).
+- Parado, o app quase não pesa (cerca de 5% de um núcleo no Painel) e pausa tudo quando está minimizado ou com um jogo em tela cheia.
 
 ## O que tem
 
@@ -69,17 +70,25 @@ use **verificar atualizações**, no canto de baixo do menu.
 | Espaço em disco | Pastas e arquivos maiores, por tipo |
 | Desinstalar | Desinstalador oficial + limpeza das sobras (pastas, registro, serviços, tarefas) |
 | Otimizar | Programas que abrem com o Windows, serviços, energia, visual, privacidade |
-| FPS | Monitor na taxa máxima, prioridade de GPU/CPU para jogos, rede, Modo jogo |
+| FPS | Monitor na taxa máxima, Modo jogo e **Diagnóstico do PC**: ReBAR, memória, monitores, TPM/Secure Boot e o limite de FPS ideal para cada monitor |
+| Laboratório | **Prova se melhorou**: mede antes e depois, no jogo (FPS, 1% low, tempo de quadro) e no PC parado (CPU, RAM, ping, boot), e dá um veredito honesto, inclusive "não fez diferença" |
 | Jogos | Perfil por jogo instalado e **Jogar com Turbo** (prepara o PC e desfaz ao sair) |
 | Drivers | Drivers da placa de vídeo, rede e áudio; atualizações pelo Windows Update |
 | Periféricos | Mouse, teclado e monitores; testes de polling e de teclas |
 
+Cada ajuste mostra se tem **ganho real**, se **depende do PC**, se é **conforto** ou se é **placebo**, com o link da fonte.
+Os placebos ficam separados e nunca entram no Turbo.
+
+![Laboratório](prints/09-laboratorio.png)
+![Gráficos do Laboratório](prints/10-laboratorio-graficos.png)
+![Diagnóstico do PC](prints/08-diagnostico.png)
 ![Limpeza](prints/02-limpeza.png)
 ![Otimizar](prints/03-otimizar.png)
 ![FPS](prints/04-fps.png)
 ![Jogos](prints/05-jogos.png)
 ![Periféricos](prints/06-perifericos-mouse.png)
 ![Drivers](prints/07-drivers.png)
+![Retrato do PC](prints/11-provas-pc.png)
 
 ## Perguntas rápidas
 
@@ -88,4 +97,6 @@ use **verificar atualizações**, no canto de baixo do menu.
   histórico ficam em `%LOCALAPPDATA%\AceleraPC` e também podem ser apagados.
 - **O controle de DPI, polling e LOD do mouse funciona com qualquer mouse?** Por enquanto só com o
   **Rapoo VT9Air**. Os outros usam as configurações do Windows e o app do fabricante.
+- **O Laboratório mexe no jogo?** Não. Ele usa o [PresentMon](https://github.com/GameTechDev/PresentMon) da Intel
+  (licença MIT), que lê os quadros de fora, pelos eventos do Windows, sem injetar nada no jogo.
 - **Idioma:** a interface é em português.
